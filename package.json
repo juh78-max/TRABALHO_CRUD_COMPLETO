@@ -2,13 +2,13 @@
   "name": "crud_juliana",
   "version": "1.0.0",
   "description": "",
-  "homepage": "https://github.com/juh78-max/TRABALHO_CRUD#readme",
+  "homepage": "https://github.com/juh78-max/TRABALHO_CRUD_COMPLETO#readme",
   "bugs": {
-    "url": "https://github.com/juh78-max/TRABALHO_CRUD/issues"
+    "url": "https://github.com/juh78-max/TRABALHO_CRUD_COMPLETO/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/juh78-max/TRABALHO_CRUD.git"
+    "url": "git+https://github.com/juh78-max/TRABALHO_CRUD_COMPLETO.git"
   },
   "license": "ISC",
   "author": "Juliana",
